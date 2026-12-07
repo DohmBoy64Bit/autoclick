@@ -13,7 +13,7 @@ allows — so the target registers them.
 ## Requirements
 
 - Windows 10 or later (x64)
-- Go 1.21+ to build from source. No third-party dependencies.
+- Go 1.27+ to build from source (`go.mod` pins it). No third-party dependencies.
 
 ## Build
 
