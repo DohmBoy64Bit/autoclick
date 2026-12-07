@@ -1,0 +1,9 @@
+# Build output
+*.exe
+
+# Internal working notes (design docs, plans, progress ledger)
+docs/
+PROGRESS.md
+
+# Go tooling
+*.test
